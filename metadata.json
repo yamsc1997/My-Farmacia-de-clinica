@@ -1,0 +1,6 @@
+{
+  "name": "Farmacia Clínica Vecindario",
+  "description": "Plataforma digital para la gestión de citas de atención clínica, preparación de pedidos, planificador de medicación y asesoramiento farmacéutico asistido por IA en Vecindario.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
